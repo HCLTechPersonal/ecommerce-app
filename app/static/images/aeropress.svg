@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Coffee maker product image">
+  <rect width="640" height="420" fill="#dbe9e3"/>
+  <rect x="200" y="64" width="172" height="260" rx="26" fill="#263238"/>
+  <rect x="222" y="94" width="128" height="192" rx="14" fill="#eef3f6"/>
+  <rect x="246" y="56" width="80" height="52" rx="18" fill="#117c5d"/>
+  <rect x="184" y="304" width="204" height="38" rx="14" fill="#117c5d"/>
+  <ellipse cx="286" cy="352" rx="132" ry="20" fill="#9fb8b0"/>
+  <circle cx="422" cy="202" r="58" fill="#d45d4c"/>
+  <circle cx="422" cy="202" r="34" fill="#fff4ef"/>
+</svg>

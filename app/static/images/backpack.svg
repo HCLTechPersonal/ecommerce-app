@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Backpack product image">
+  <rect width="640" height="420" fill="#e2edf1"/>
+  <path d="M228 130c0-62 38-96 92-96s92 34 92 96" fill="none" stroke="#1b2430" stroke-width="28" stroke-linecap="round"/>
+  <rect x="190" y="104" width="260" height="244" rx="48" fill="#117c5d"/>
+  <rect x="230" y="148" width="180" height="74" rx="26" fill="#46a080"/>
+  <rect x="246" y="252" width="148" height="64" rx="22" fill="#d45d4c"/>
+  <path d="M190 172c-42 28-54 78-34 126" fill="none" stroke="#263238" stroke-width="20" stroke-linecap="round"/>
+  <path d="M450 172c42 28 54 78 34 126" fill="none" stroke="#263238" stroke-width="20" stroke-linecap="round"/>
+  <ellipse cx="320" cy="358" rx="178" ry="22" fill="#b8c6d3"/>
+</svg>

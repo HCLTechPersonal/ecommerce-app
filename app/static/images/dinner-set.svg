@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Dinner set product image">
+  <rect width="640" height="420" fill="#eef1e5"/>
+  <ellipse cx="320" cy="250" rx="160" ry="82" fill="#d45d4c"/>
+  <ellipse cx="320" cy="246" rx="112" ry="54" fill="#fff7ef"/>
+  <ellipse cx="222" cy="162" rx="70" ry="36" fill="#276fbf"/>
+  <ellipse cx="222" cy="159" rx="46" ry="22" fill="#f8fbff"/>
+  <ellipse cx="424" cy="162" rx="70" ry="36" fill="#117c5d"/>
+  <ellipse cx="424" cy="159" rx="46" ry="22" fill="#f8fbff"/>
+  <rect x="164" y="320" width="312" height="24" rx="12" fill="#cbd5c0"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Headphones product image">
+  <rect width="640" height="420" fill="#dfeaf5"/>
+  <path d="M190 226c0-92 58-154 130-154s130 62 130 154" fill="none" stroke="#1b2430" stroke-width="34" stroke-linecap="round"/>
+  <rect x="146" y="206" width="94" height="138" rx="34" fill="#276fbf"/>
+  <rect x="400" y="206" width="94" height="138" rx="34" fill="#276fbf"/>
+  <rect x="174" y="232" width="38" height="86" rx="18" fill="#b9d7ef"/>
+  <rect x="428" y="232" width="38" height="86" rx="18" fill="#b9d7ef"/>
+  <ellipse cx="320" cy="350" rx="190" ry="22" fill="#b8c6d3"/>
+</svg>

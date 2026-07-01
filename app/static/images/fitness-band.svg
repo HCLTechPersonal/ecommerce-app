@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Fitness band product image">
+  <rect width="640" height="420" fill="#e6eef8"/>
+  <rect x="272" y="40" width="96" height="120" rx="32" fill="#1b2430"/>
+  <rect x="248" y="132" width="144" height="158" rx="44" fill="#276fbf"/>
+  <rect x="274" y="160" width="92" height="102" rx="24" fill="#101820"/>
+  <path d="M296 214l18 18 34-48" fill="none" stroke="#48d597" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="272" y="264" width="96" height="118" rx="32" fill="#1b2430"/>
+  <ellipse cx="320" cy="354" rx="144" ry="22" fill="#b8c6d3"/>
+</svg>
