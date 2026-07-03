@@ -95,3 +95,17 @@ def test_search_and_price_filters(tmp_path):
     products = response.json()
     assert len(products) == 1
     assert "Coffee" in products[0]["name"]
+
+
+def test_price_sort_directions(tmp_path):
+    with make_client(tmp_path) as client:
+        asc_response = client.get("/api/products", params={"sort": "price_asc"})
+        desc_response = client.get("/api/products", params={"sort": "price_desc"})
+
+    assert asc_response.status_code == 200
+    assert desc_response.status_code == 200
+
+    asc_prices = [product["price_cents"] for product in asc_response.json()]
+    desc_prices = [product["price_cents"] for product in desc_response.json()]
+
+    assert asc_prices == sorted(asc_prices)
