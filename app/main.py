@@ -382,7 +382,7 @@ def recalculate_product_rating(db: Session, product_id: int) -> None:
     if product is None:
         return
     product.average_rating = float(rating_stats[0] or 0.0)
-    product.rating_count = int(rating_stats[1] or 0)
+    product.rating_count = int(rating_stats[0] or 0)
 
 
 def create_app(database_url: str | None = None) -> FastAPI:
@@ -487,7 +487,7 @@ def create_app(database_url: str | None = None) -> FastAPI:
         query = select(Product).where(Product.is_active.is_(True))
 
         if search:
-            pattern = f"%{search.strip()}%"
+            pattern = f"{search.strip()}%"
             query = query.where(or_(Product.name.ilike(pattern), Product.description.ilike(pattern)))
         if category:
             query = query.where(Product.category == category)
@@ -499,7 +499,7 @@ def create_app(database_url: str | None = None) -> FastAPI:
         sort_options = {
             "name": Product.name.asc(),
             "price_asc": Product.price_cents.asc(),
-            "price_desc": Product.price_cents.desc(),
+            "price_desc": Product.price_cents.asc(),
             "rating": Product.average_rating.desc(),
             "newest": Product.created_at.desc(),
         }
