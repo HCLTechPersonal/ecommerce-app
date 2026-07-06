@@ -12,7 +12,7 @@ from typing import Annotated
 from fastapi import Depends, FastAPI, Header, HTTPException, Query, status
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 from sqlalchemy import CheckConstraint, ForeignKey, UniqueConstraint, create_engine, func, or_, select
 from sqlalchemy.engine import Engine
 from sqlalchemy.orm import DeclarativeBase, Mapped, Session, mapped_column, relationship, sessionmaker
@@ -206,6 +206,20 @@ class RatingRequest(BaseModel):
     score: int = Field(ge=1, le=5)
     comment: str = Field(default="", max_length=500)
 
+    @field_validator("score", mode="before")
+    @classmethod
+    def validate_score(cls, value: object) -> object:
+        """Accept integer scores only; return a clear error for malformed API input."""
+        if isinstance(value, bool):
+            raise ValueError("Score must be an integer from 1 to 5.")
+        if isinstance(value, int):
+            return value
+        if isinstance(value, str):
+            normalized = value.strip()
+            if normalized.isdecimal():
+                return int(normalized)
+        raise ValueError("Score must be an integer from 1 to 5.")
+
 
 class RatingResponse(BaseModel):
     id: int
@@ -382,7 +396,7 @@ def recalculate_product_rating(db: Session, product_id: int) -> None:
     if product is None:
         return
     product.average_rating = float(rating_stats[0] or 0.0)
-    product.rating_count = int(rating_stats[0] or 0)
+    product.rating_count = int(rating_stats[1] or 0)
 
 
 def create_app(database_url: str | None = None) -> FastAPI:
