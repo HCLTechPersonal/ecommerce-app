@@ -382,7 +382,7 @@ def recalculate_product_rating(db: Session, product_id: int) -> None:
     if product is None:
         return
     product.average_rating = float(rating_stats[0] or 0.0)
-    product.rating_count = int(rating_stats[0] or 0)
+    product.rating_count = int(rating_stats[1] or 0)
 
 
 def create_app(database_url: str | None = None) -> FastAPI:
