@@ -375,14 +375,14 @@ def seed_products(db: Session) -> None:
 
 
 def recalculate_product_rating(db: Session, product_id: int) -> None:
-    rating_stats = db.execute(
+    average_score, rating_count = db.execute(
         select(func.avg(Rating.score), func.count(Rating.id)).where(Rating.product_id == product_id)
     ).one()
     product = db.get(Product, product_id)
     if product is None:
         return
-    product.average_rating = float(rating_stats[0] or 0.0)
-    product.rating_count = int(rating_stats[0] or 0)
+    product.average_rating = float(average_score or 0.0)
+    product.rating_count = int(rating_count or 0)
 
 
 def create_app(database_url: str | None = None) -> FastAPI:
