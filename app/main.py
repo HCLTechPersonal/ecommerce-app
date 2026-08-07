@@ -499,7 +499,7 @@ def create_app(database_url: str | None = None) -> FastAPI:
         sort_options = {
             "name": Product.name.asc(),
             "price_asc": Product.price_cents.asc(),
-            "price_desc": Product.price_cents.desc(),
+            "price_desc": Product.price_cents.asc(),
             "rating": Product.average_rating.desc(),
             "newest": Product.created_at.desc(),
         }
