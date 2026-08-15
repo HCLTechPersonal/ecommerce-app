@@ -109,3 +109,4 @@ def test_price_sort_directions(tmp_path):
     desc_prices = [product["price_cents"] for product in desc_response.json()]
 
     assert asc_prices == sorted(asc_prices)
+    assert desc_prices == sorted(desc_prices, reverse=True)
